@@ -69,3 +69,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid rgb
 .organizer-card h3{font-size:1.05rem}
 @media(max-width:620px){.brand{height:52px}.brand img{height:46px;max-width:132px}.home-banner img{max-height:none}.home-hero{padding:32px 0 40px}.institution-logo{height:78px}}
 
+
+
+/* Centered animated conference identity */
+.home-hero{position:relative;isolation:isolate;text-align:center;background:linear-gradient(115deg,#fff7f0 0%,#f2f5ff 38%,#fff0e5 72%,#f5f8ff 100%);background-size:240% 240%;animation:eidt-gradient-drift 22s ease-in-out infinite;padding:clamp(54px,7vw,88px) 0}
+.home-hero .container{display:flex;flex-direction:column;align-items:center}
+.home-hero h1{max-width:960px;margin:8px auto 0}
+.home-hero h2{margin:16px 0 8px}
+.home-hero p{max-width:780px;margin-left:auto;margin-right:auto}
+.home-hero .hero-meta{justify-content:center;margin:24px 0 28px}
+.home-hero .button{margin:0 auto}
+@keyframes eidt-gradient-drift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@media(prefers-reduced-motion:reduce){.home-hero{animation:none;background-position:50% 50%}}
+
