@@ -1,0 +1,366 @@
+{
+  "conference": {
+    "acronym": "EIDT",
+    "year": 2027,
+    "title": "International Conference on Explainable Intelligence in Digital Twins",
+    "edition": "The 3rd International Conference on Explainable Intelligence in Digital Twins",
+    "dates": "25–27 August 2027",
+    "location": "Dong Nai City, Vietnam",
+    "format": "Hybrid Conference",
+    "edas": "https://edas.info/N36003",
+    "email": "eidt-conf@ou.edu.vn",
+    "venue": "Ho Chi Minh City Open University (HCMCOU) – Dong Nai Branch",
+    "address": "Nguyen Van Duc Street, Long Hung Ward, Dong Nai City, Vietnam"
+  },
+  "navigation": [
+    [
+      "Home",
+      "index.html"
+    ],
+    [
+      "About",
+      "pages/about.html"
+    ],
+    [
+      "Important Dates",
+      "pages/dates.html"
+    ],
+    [
+      "Call for Papers",
+      "pages/call-for-papers.html"
+    ],
+    [
+      "Committees",
+      "pages/committees.html"
+    ],
+    [
+      "Keynotes",
+      "pages/keynotes.html"
+    ],
+    [
+      "Registration",
+      "pages/registration.html"
+    ],
+    [
+      "Venue",
+      "pages/venue.html"
+    ]
+  ],
+  "archive": [
+    {
+      "year": 2026,
+      "title": "EIDT 2026",
+      "url": "archive/eidt-2026/",
+      "source": "https://eidt.ou.edu.vn/eidt-26/"
+    },
+    {
+      "year": 2025,
+      "title": "EIDT 2025",
+      "url": "archive/eidt-2025/",
+      "source": "https://eidt.ou.edu.vn/eidt-25/"
+    }
+  ],
+  "dates": [
+    [
+      "Paper submission",
+      "15 March 2027"
+    ],
+    [
+      "Acceptance notification",
+      "01 June 2027"
+    ],
+    [
+      "Camera-ready paper",
+      "10 June 2027"
+    ],
+    [
+      "Registration & payment",
+      "10 June 2027"
+    ],
+    [
+      "Conference",
+      "25–27 August 2027"
+    ]
+  ],
+  "tracks": [
+    {
+      "title": "Track 1: Hardware and Infrastructure",
+      "topics": [
+        "AI Chip Architecture and Design",
+        "Integrated Systems and Solutions",
+        "Embedded Platforms and IoT",
+        "Hardware and Middleware Measurement",
+        "System Interoperability"
+      ]
+    },
+    {
+      "title": "Track 2: Explainable AI Techniques and Methodologies",
+      "topics": [
+        "Explainability in AI Models",
+        "Visualizing AI Decision-Making Processes",
+        "Quantitative Metrics for Explainability and Transparency",
+        "Blockchain-Integrated XAI",
+        "XAI Analysis and Measurement"
+      ]
+    },
+    {
+      "title": "Track 3: Intelligent Communication and Networking",
+      "topics": [
+        "Scaling AI Models with Computational Network Architectures",
+        "Intelligent Network Infrastructure for Real-time Services",
+        "In-network Intelligent Computing",
+        "Scalable Network Solutions",
+        "Time-Sensitive Network Optimization"
+      ]
+    },
+    {
+      "title": "Track 4: Autonomous Systems and Critical Applications",
+      "topics": [
+        "Explainability in Autonomous Vehicles and Robotics",
+        "XAI in Healthcare",
+        "XAI for Financial Decision-Making",
+        "Intrusion Detection and Threat Analysis with Explainability",
+        "XAI in Social Services"
+      ]
+    },
+    {
+      "title": "Track 5: Human–AI Interaction",
+      "topics": [
+        "User Interfaces for AI Explainability",
+        "Cognitive Aspects of Human Trust in AI Systems",
+        "Human-in-the-Loop Approaches to AI Decision-Making",
+        "Human-AI Illustration and Interaction",
+        "Explainable Software Engineering"
+      ]
+    }
+  ],
+  "committees": [
+    {
+      "name": "Honorary Chairs",
+      "members": [
+        "Chinh Nguyen Quoc — International University – VNUHCM, Vietnam",
+        "Fadi Dornaika — University of the Basque Country UPV/EHU, Spain",
+        "Ha Nguyen Minh — Ho Chi Minh City Open University, Vietnam"
+      ]
+    },
+    {
+      "name": "Steering Chairs",
+      "members": [
+        "Ali Mansour — ENSTA Paris, Polytechnic Institute of Paris, France",
+        "Hyeonjoon Moon — Sejong University, South Korea",
+        "Linh Trung Nguyen — Vietnam National University, Vietnam",
+        "Long Bao Le — University of Quebec, Canada",
+        "U-Xuan Tan — Singapore University of Technology and Design, Singapore",
+        "Sungrae Cho — Chung-Ang University, South Korea",
+        "Takeshi Takahashi — National Institute of Information and Communications Technology, Japan"
+      ]
+    },
+    {
+      "name": "General Chairs",
+      "members": [
+        "Nhu-Ngoc Dao — Hallym University, South Korea",
+        "Vinh Truong Hoang — Ho Chi Minh City Open University, Vietnam"
+      ]
+    },
+    {
+      "name": "Program Chairs",
+      "members": [
+        "Laihyuk Park — Seoul National University of Science & Technology, South Korea",
+        "Trong-Minh Hoang — Posts and Telecommunications Institute of Technology, Vietnam",
+        "Woongsoo Na — Kongju National University, South Korea"
+      ]
+    },
+    {
+      "name": "Local Organizing Chairs",
+      "members": [
+        "Vuong Nguyen Luong — FPT University, Vietnam",
+        "Thien Ho Huong — Ho Chi Minh City Open University, Vietnam"
+      ]
+    },
+    {
+      "name": "Track Chairs",
+      "members": [
+        "Binh Nguyen Phu — Victoria University of Wellington, New Zealand",
+        "Cong Lam Sinh — UET-VNU, Vietnam",
+        "Denis Hamad — University of the Littoral Opal Coast, France",
+        "Kittikhun Meethongjan — Suan Sunandha Rajabhat University, Thailand",
+        "Nam-Hoang Nguyen — Vietnam National University, Vietnam",
+        "Nhut Do Tri — University of Information Technology, Vietnam",
+        "Salah Bekhouche — Huawei, Finland",
+        "Satya Ranjan Dash — School of Computer Application KIIT University, India",
+        "Thi-Thu-Hong Phan — FPT University, Vietnam",
+        "Thongchai Surinwarangkoon — Suan Sunandha Rajabhat University, Thailand",
+        "Trang Do Thi Thu — Ministry of Business, Innovation and Employment, New Zealand",
+        "Trung-Kien Pham — International University, VNU-HCMC, Vietnam",
+        "Yong-Guk Kim — Sejong University, South Korea"
+      ]
+    },
+    {
+      "name": "Workshop Chairs",
+      "members": [
+        "Chavis Srichan — Khon Kaen University, Thailand",
+        "Lien Minh Dang — Sejong University, South Korea",
+        "Pobporn Danvirutai — Khon Kaen University, Thailand",
+        "Ta Minh Thanh — Le Quy Don Technical University, Vietnam",
+        "Thanh Duong Huu — Ho Chi Minh City Open University, Vietnam",
+        "Van Dat Tuong — Hanoi University of Science and Technology, Vietnam"
+      ]
+    },
+    {
+      "name": "Publicity Chairs",
+      "members": [
+        "Bay Nguyen Van — Ho Chi Minh City Open University, Vietnam",
+        "Duc-Tan Tran — Phenikaa University, Vietnam",
+        "Tri-Hai Nguyen — Van Lang University, Vietnam",
+        "Nam Vo — The American University in Vietnam, Vietnam",
+        "Viet-Tuan Le — Ho Chi Minh City Open University, Vietnam",
+        "Thanh Phung Truong — Ho Chi Minh City University of Technology, Vietnam"
+      ]
+    },
+    {
+      "name": "Finance Chairs",
+      "members": [
+        "Thao Nguyen Thi Phuong — Ho Chi Minh City Open University, Vietnam",
+        "Hau Nguyen Trung — Ho Chi Minh City Open University, Vietnam",
+        "Minh Le Quang — Ho Chi Minh City Open University, Vietnam"
+      ]
+    },
+    {
+      "name": "Program Committee",
+      "members": [
+        "Abdelmalik Moujahid — Universidad Internacional de La Rioja, Spain",
+        "Abdullah Baradaaji — Lebanese International University, Lebanon",
+        "Abhijit Mitra — Indraprastha Institute of Information Technology Delhi, India",
+        "Ammar Assoum — Lebanese International University, Lebanon",
+        "Andrea Marotta — Università degli Studi dell’Aquila, Italy",
+        "Anh Dinh Thi Kieu — University of Ulsan, South Korea",
+        "Bach Nguyen Hoai — Victoria University of Wellington, New Zealand",
+        "Bouthaina Lahib Slika — University of the Basque Country UPV/EHU, Spain",
+        "Cong Truong Thanh — University of Finance – Marketing, Vietnam",
+        "Cuong Vu Chi — Ho Chi Minh City University of Technology and Education",
+        "Daphne Teck Ching Lai — Universiti Brunei Darussalam, Brunei",
+        "Dat Nguyen Tien — Ho Chi Minh City Open University, Vietnam",
+        "Deepika Koundal — University of Eastern Finland, Finland",
+        "Duc Minh Vo — University of Tokyo, Japan",
+        "Fares Bougourzi — JUNIA, Lille, France",
+        "Giap Le Dang — Ho Chi Minh City Open University, Vietnam",
+        "Hai Duong Van — Dalat University, Vietnam",
+        "Hop Do Trong — Vietnam National University, Vietnam",
+        "Hung Phuoc Truong — Ho Chi Minh City University of Science, Vietnam",
+        "Ignacio Arganda — University of the Basque Country UPV/EHU, Spain",
+        "Jinan Charefeddine — De Vinci Research Center, France",
+        "Joseph Constantin — Lebanese International University, Lebanon",
+        "Karim Hammoudi — University of Haute Alsace, France",
+        "Kietikul Jearanaitanakij — King Mongkut’s Institute of Technology Ladkrabang, Thailand",
+        "Lidia Ogiela — AGH University of Krakow, Poland",
+        "Longfeng HOU — University of Shanghai for Science and Technology, China",
+        "Mai Luong Chi — Ho Chi Minh City Open University, Vietnam",
+        "Meirambek Zhaparov — Paragon International University, Cambodia",
+        "Minh Tuan Dang — CMC University, Vietnam",
+        "Mung Nguyen Xuan — Sejong University, South Korea",
+        "Nagore Barrena — University of the Basque Country UPV/EHU, Spain",
+        "Nam Tran Thanh — Ton Duc Thang University, Vietnam",
+        "Nancy Chindeb — De Vinci Research Center, Paris, France",
+        "Nghi Doan Thanh — An Giang University, Vietnam",
+        "Nghia Luong Van — Pham Van Dong University, Vietnam",
+        "Ngoc Quoc Ly — Ho Chi Minh City University of Science, Vietnam",
+        "Nguyen Le Phu — Nguyen Tat Thanh University, Vietnam",
+        "Nguyen Trinh Trung Duong — University of Copenhagen, Denmark",
+        "Somsawut Nindam — Kasetsart University, Sriracha Campus, Thailand",
+        "Pendar Alirezazadeh — German Rheumatism Research Center Berlin, Germany",
+        "Prohim Tam — American University of Phnom Penh, Cambodia",
+        "Riccardo CORRADO — CamEd Business School, Cambodia",
+        "Rina BUOY — Techo Startup Center, Cambodia",
+        "Ruslan Isaev — Paragon International University, Cambodia",
+        "Samah Hijazi — Lebanese International University, Lebanon",
+        "Shariq Bashir — Universiti Brunei Darussalam, Brunei",
+        "Tam Sakirin — University of Puthisastra, Cambodia",
+        "Thanh Tuan Pham — University of Ulsan, South Korea",
+        "Toan Do Nang — Vietnam Academy of Science and Technology, Vietnam",
+        "Trung Hieu Nguyen — University of South-Eastern University, Norway",
+        "Trung Nguyen Quoc — FPT University, Ho Chi Minh, Vietnam",
+        "Tuan Truong Cong — Ho Chi Minh City Open University, Vietnam",
+        "Urszula Ogiela — AGH University of Krakow, Poland",
+        "Van Ho Hai — FPT University, Vietnam",
+        "Van-Dat Tuong — Hanoi University of Science and Technology, Vietnam",
+        "Vuong Ngo Minh — Dublin University, Ireland",
+        "William Tran — University of Toronto, Canada",
+        "Young Soo Suh — University of Ulsan, South Korea"
+      ]
+    }
+  ],
+  "organizers": [
+    {
+      "name": "Ho Chi Minh City Open University",
+      "country": "Vietnam",
+      "role": "Host",
+      "url": "https://en.ou.edu.vn/"
+    },
+    {
+      "name": "International University – VNU-HCMC",
+      "country": "Vietnam",
+      "role": "Co-organizer",
+      "url": "https://hcmiu.edu.vn/"
+    },
+    {
+      "name": "Kasetsart University",
+      "country": "Thailand",
+      "role": "Technical Sponsor",
+      "url": "https://www.ku.ac.th/"
+    },
+    {
+      "name": "Suan Sunandha Rajabhat University",
+      "country": "Thailand",
+      "role": "Technical Sponsor",
+      "url": "https://ssru.ac.th/"
+    },
+    {
+      "name": "Sejong University",
+      "country": "South Korea",
+      "role": "Technical Sponsor",
+      "url": "https://en.sejong.ac.kr/"
+    },
+    {
+      "name": "Chung-Ang University",
+      "country": "South Korea",
+      "role": "Technical Sponsor",
+      "url": "https://neweng.cau.ac.kr/"
+    }
+  ],
+  "registration": {
+    "fees": [
+      [
+        "General author",
+        "$250",
+        "$200"
+      ],
+      [
+        "Listener",
+        "$150",
+        "$50"
+      ],
+      [
+        "Additional paper (max. 3)",
+        "$50",
+        "$50"
+      ]
+    ],
+    "deadline": "10 June 2027",
+    "steps": [
+      "In EDAS, visit the My Profile tab and verify your name, affiliation, country, and email address.",
+      "Download and complete the conference copyright form using the link provided by the organizers.",
+      "Upload the completed copyright form and final manuscript source files through EDAS before 10 June 2027."
+    ],
+    "notes": [
+      "Microsoft Word submissions: upload the .docx file.",
+      "LaTeX submissions: compress all source files into a .zip file. .rar files are not accepted."
+    ],
+    "policy": "The registration fee is non-refundable. All participants are responsible for completing registration before the deadline."
+  },
+  "publication": "Accepted and presented papers will be published in Springer’s Lecture Notes in Electrical Engineering (LNEE) proceedings, indexed in Scopus, and archived in the Springer Digital Library.",
+  "about": [
+    "The integration of explainable intelligence in digital twins offers significant advantages by enhancing transparency, trust, and informed decision-making across domains including manufacturing, healthcare, transportation, and smart cities. By combining real-time data with AI-driven analytics, digital twins enable predictive maintenance, process optimization, transparent communication, and intelligent automation.",
+    "These technologies also introduce critical challenges related to AI bias, scalability of explainable methods, and the balance between performance and interpretability. EIDT provides a dedicated forum for researchers and practitioners to exchange ideas, foster collaboration, and advance trustworthy and interpretable AI-driven systems.",
+    "EIDT 2027 continues this mission as an international platform for high-quality research exchange, interdisciplinary collaboration, and advances in explainable artificial intelligence and digital twin systems."
+  ]
+}
