@@ -292,37 +292,43 @@
       "name": "Ho Chi Minh City Open University",
       "country": "Vietnam",
       "role": "Host",
-      "url": "https://en.ou.edu.vn/"
+      "url": "https://en.ou.edu.vn/",
+      "logo": "assets/logos/hcmcou.png"
     },
     {
       "name": "International University – VNU-HCMC",
       "country": "Vietnam",
       "role": "Co-organizer",
-      "url": "https://hcmiu.edu.vn/"
+      "url": "https://hcmiu.edu.vn/",
+      "logo": "assets/logos/international-university.svg"
     },
     {
       "name": "Kasetsart University",
       "country": "Thailand",
       "role": "Technical Sponsor",
-      "url": "https://www.ku.ac.th/"
+      "url": "https://www.ku.ac.th/",
+      "logo": "assets/logos/kasetsart.svg"
     },
     {
       "name": "Suan Sunandha Rajabhat University",
       "country": "Thailand",
       "role": "Technical Sponsor",
-      "url": "https://ssru.ac.th/"
+      "url": "https://ssru.ac.th/",
+      "logo": "assets/logos/ssru.png"
     },
     {
       "name": "Sejong University",
       "country": "South Korea",
       "role": "Technical Sponsor",
-      "url": "https://en.sejong.ac.kr/"
+      "url": "https://en.sejong.ac.kr/",
+      "logo": "assets/logos/sejong.svg"
     },
     {
       "name": "Chung-Ang University",
       "country": "South Korea",
       "role": "Technical Sponsor",
-      "url": "https://neweng.cau.ac.kr/"
+      "url": "https://neweng.cau.ac.kr/",
+      "logo": "assets/logos/chung-ang.png"
     }
   ],
   "registration": {
