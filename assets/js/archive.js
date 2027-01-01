@@ -4,7 +4,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 function section(id,title,body){return '<section class="archive-section" id="'+id+'"><h2>'+title+'</h2>'+body+'</section>'}
 function list(items){return '<ul class="archive-bullets">'+items.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'}
 function render(d,key){
- const base='archive/'+key+'/';
+ const base='';
  const nav=d.nav.map((n,i)=>'<a href="#'+esc(n[1])+'"'+(i===0?' class="active"':'')+'>'+esc(n[0])+'</a>').join('');
  const facts=d.facts.map(x=>'<div class="archive-fact"><span>'+esc(x[0])+'</span><strong>'+esc(x[1])+'</strong></div>').join('');
  const topics=d.topics.map(t=>'<article class="archive-card"><h3>'+esc(t.title)+'</h3>'+list(t.items)+'</article>').join('');
