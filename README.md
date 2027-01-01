@@ -1,17 +1,15 @@
-# EIDT 2027 Conference Website
+# EIDT Conference Website
 
-Static, responsive GitHub Pages website for the International Conference on Explainable Intelligence in Digital Twins (EIDT 2027).
+## Project structure
 
-## Local preview
+- `index.html` — homepage.
+- `pages/` — separate conference pages.
+- `data/site.json` — centralized conference data and navigation.
+- `assets/css/` — stylesheets.
+- `assets/js/` — shared JavaScript.
+- `assets/images/`, `assets/logos/`, `assets/documents/` — media and downloads.
+- `archive/eidt-YYYY/` — separate directory for each previous conference edition.
 
-Open `index.html` in a browser. The site uses Tailwind CSS via CDN and Google Fonts.
+Edit `data/site.json` to update conference details, dates, topics, committees, organizers, and registration. GitHub Pages can deploy directly from `main` at the repository root; no build step is required.
 
-## Deployment
-
-The repository is configured for GitHub Pages from the `main` branch. Once Pages is enabled, the site is served from the repository's root.
-
-## Content
-
-The website presents the conference overview, important dates, call for papers, publication information, organizing institutions, committees, keynote status, registration information, venue, and links to previous EIDT editions.
-
-Conference information is based on the official website: https://eidt.ou.edu.vn/
+Official source: https://eidt.ou.edu.vn/
