@@ -5,7 +5,8 @@ function section(id,title,body){return '<section class="archive-section" id="'+i
 function list(items){return '<ul class="archive-bullets">'+items.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'}
 function render(d,key){
  const base='';
- const nav=d.nav.map((n,i)=>'<a href="#'+esc(n[1])+'"'+(i===0?' class="active"':'')+'>'+esc(n[0])+'</a>').join('');
+ const navIcons={overview:'fa-house',facts:'fa-chart-simple',themes:'fa-lightbulb',highlights:'fa-star',keynotes:'fa-microphone-lines',organizers:'fa-building-columns',proceedings:'fa-book-open'};
+ const nav=d.nav.map((n,i)=>'<a href="#'+esc(n[1])+'"'+(i===0?' class="active"':'')+' aria-label="'+esc(n[0])+'" title="'+esc(n[0])+'"><i class="fa-solid '+(navIcons[n[1]]||'fa-circle')+'" aria-hidden="true"></i><span>'+esc(n[0])+'</span></a>').join('');
  const facts=d.facts.map(x=>'<div class="archive-fact"><span>'+esc(x[0])+'</span><strong>'+esc(x[1])+'</strong></div>').join('');
  const topics=d.topics.map(t=>'<article class="archive-card"><h3>'+esc(t.title)+'</h3>'+list(t.items)+'</article>').join('');
  const highlights=list(d.highlights);
@@ -23,11 +24,13 @@ function render(d,key){
  if(speakers)html+=section('keynotes','Keynote speakers','<div class="archive-keynote-grid">'+speakers+'</div>');
  html+=section('organizers','Organizing institutions','<div class="archive-card-grid">'+organizers+'</div>');
  html+=section('proceedings','Conference proceedings',proceeding);
- html+='</main><nav class="archive-side-nav" aria-label="On this page"><p class="nav-title">On this page</p>'+nav+'</nav></div>';
+ html+='</main><nav class="archive-side-nav" aria-label="On this page"><button class="archive-nav-toggle" type="button" aria-expanded="true" aria-label="Collapse page navigation" title="Collapse navigation"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button><p class="nav-title">On this page</p><div class="archive-nav-links">'+nav+'</div></nav></div>';
  html+='<footer class="archive-footer"><div class="archive-footer-inner"><div><strong>'+esc(d.shortTitle)+'</strong><p>International Conference on Explainable Intelligence in Digital Twins</p><p>Historical conference archive · © '+d.year+'</p></div><div><div class="footer-links"><a href="../../index.html">EIDT 2027</a><a href="../../index.html#archive">Conference archive</a></div><a class="flag-counter" href="https://info.flagcounter.com/P1VI" target="_blank" rel="noopener" aria-label="View website visitor statistics"><img src="https://s01.flagcounter.com/count2/P1VI/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_4/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Visitor counter"></a></div></div></footer>';
  document.getElementById('archive-app').innerHTML=html;
- const links=[...document.querySelectorAll('.archive-side-nav a')],sections=links.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean);
- if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>{const active=a.hash==='#'+e.target.id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});const activeLink=links.find(a=>a.hash==='#'+e.target.id);if(activeLink&&window.matchMedia('(max-width: 980px)').matches)activeLink.scrollIntoView({block:'nearest',inline:'nearest'})}}),{rootMargin:'-20% 0px -68% 0px'});sections.forEach(s=>io.observe(s))}
+ const sideNav=document.querySelector('.archive-side-nav'),toggle=sideNav.querySelector('.archive-nav-toggle');
+ toggle.addEventListener('click',()=>{const collapsed=sideNav.classList.toggle('is-collapsed');toggle.setAttribute('aria-expanded',String(!collapsed));toggle.setAttribute('aria-label',collapsed?'Expand page navigation':'Collapse page navigation');toggle.title=collapsed?'Expand navigation':'Collapse navigation';toggle.innerHTML='<i class="fa-solid '+(collapsed?'fa-chevron-left':'fa-chevron-right')+'" aria-hidden="true"></i>'});
+ const links=[...sideNav.querySelectorAll('.archive-nav-links a')],sections=links.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean);
+ if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>{const active=a.hash==='#'+e.target.id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});}}),{rootMargin:'-20% 0px -68% 0px'});sections.forEach(s=>io.observe(s))}
 }
 document.addEventListener('DOMContentLoaded',function(){
  const key=document.body.dataset.archive;
