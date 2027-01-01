@@ -20,7 +20,7 @@ function render(d,key){
  html+=section('facts','EIDT '+d.year+' at a glance','<div class="archive-facts">'+facts+'</div>');
  html+=section('themes','Research themes','<div class="archive-topic-grid">'+topics+'</div>');
  html+=section('highlights','Conference highlights',highlights);
- if(speakers)html+=section('keynotes','Keynote speakers',speakers);
+ if(speakers)html+=section('keynotes','Keynote speakers','<div class="archive-keynote-grid">'+speakers+'</div>');
  html+=section('organizers','Organizing institutions','<div class="archive-card-grid">'+organizers+'</div>');
  html+=section('proceedings','Conference proceedings',proceeding);
  html+='</main><aside class="archive-side-nav"><p class="nav-title">On this page</p>'+nav+'</aside></div>';
