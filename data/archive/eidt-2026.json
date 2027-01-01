@@ -101,36 +101,42 @@
     }
   ],
   "organizers": [
-    [
-      "Ho Chi Minh City Open University (HCMCOU)",
-      "Vietnam",
-      "Host"
-    ],
-    [
-      "Posts and Telecommunications Institute of Technology (PTIT)",
-      "Vietnam",
-      "Co-organizer"
-    ],
-    [
-      "Kasetsart University",
-      "Thailand",
-      "Technical support"
-    ],
-    [
-      "Sejong University",
-      "South Korea",
-      "Technical support"
-    ],
-    [
-      "Chung-Ang University",
-      "South Korea",
-      "Technical support"
-    ],
-    [
-      "Samsung",
-      "South Korea",
-      "Industry sponsor"
-    ]
+    {
+      "0": "Ho Chi Minh City Open University (HCMCOU)",
+      "1": "Vietnam",
+      "2": "Host",
+      "logo": "../../assets/logos/hcmcou.png"
+    },
+    {
+      "0": "Posts and Telecommunications Institute of Technology (PTIT)",
+      "1": "Vietnam",
+      "2": "Co-organizer",
+      "logo": "images/organizers/ptit.webp"
+    },
+    {
+      "0": "Kasetsart University",
+      "1": "Thailand",
+      "2": "Technical support",
+      "logo": "../../assets/logos/kasetsart.svg"
+    },
+    {
+      "0": "Sejong University",
+      "1": "South Korea",
+      "2": "Technical support",
+      "logo": "../../assets/logos/sejong.svg"
+    },
+    {
+      "0": "Chung-Ang University",
+      "1": "South Korea",
+      "2": "Technical support",
+      "logo": "../../assets/logos/chung-ang.png"
+    },
+    {
+      "0": "Samsung",
+      "1": "South Korea",
+      "2": "Industry sponsor",
+      "logo": null
+    }
   ],
   "proceedings": {
     "title": "Proceedings of the 2nd International Conference on Explainable Intelligence in Digital Twins (EIDT 2026)",
