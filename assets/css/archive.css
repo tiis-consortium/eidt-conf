@@ -81,3 +81,26 @@ a:focus-visible{outline:3px solid rgba(233,120,50,.5);outline-offset:3px}
 .archive-organizer h3{font-size:1.02rem}
 @media(max-width:760px){.archive-brand{height:58px}.archive-brand img{height:46px;max-width:150px}.archive-banner img{max-height:none}.archive-hero-copy .archive-hero-inner{width:calc(100% - 32px);padding:30px 0 34px}}
 
+
+
+/* Centered archive conference information with restrained gradient motion */
+.archive-hero-copy{position:relative;overflow:hidden;text-align:center;background:linear-gradient(115deg,#fff7f0 0%,#f1f5ff 38%,#fff0e5 72%,#f5f8ff 100%);background-size:240% 240%;animation:eidt-gradient-drift 22s ease-in-out infinite}
+.archive-hero-copy .archive-hero-inner{display:flex;flex-direction:column;align-items:center;width:min(1240px,calc(100% - 44px));padding:clamp(48px,7vw,82px) 0}
+.archive-hero-copy h1{max-width:1050px;margin-left:auto;margin-right:auto}
+.archive-hero-copy .archive-subtitle{max-width:820px;margin:0 auto}
+.archive-hero-copy .archive-meta{justify-content:center}
+.archive-keynote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.archive-keynote-grid .archive-speaker{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:start;padding:18px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.88);box-shadow:0 5px 20px rgba(25,45,70,.035)}
+.archive-keynote-grid .archive-speaker img{width:104px;height:124px;object-fit:cover;object-position:center top;border-radius:13px}
+.archive-keynote-grid .archive-speaker-content{min-width:0}
+.archive-keynote-grid .archive-speaker h3{font-size:1.08rem}
+.archive-keynote-grid .archive-talk-title{font-size:.98rem;margin:10px 0}
+.archive-keynote-grid .archive-speaker-detail{font-size:.9rem;line-height:1.58;margin-top:10px}
+.archive-keynote-grid .archive-speaker-detail h4{margin-bottom:6px}
+.archive-keynote-grid .archive-speaker-detail p{margin-bottom:9px}
+.archive-keynote-grid .archive-bio{margin-top:12px;padding:11px 13px}
+@keyframes eidt-gradient-drift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@media(max-width:900px){.archive-keynote-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.archive-hero-copy .archive-hero-inner{width:calc(100% - 32px);padding:44px 0}.archive-keynote-grid .archive-speaker{grid-template-columns:88px minmax(0,1fr);gap:13px;padding:15px}.archive-keynote-grid .archive-speaker img{width:88px;height:108px}}
+@media(prefers-reduced-motion:reduce){.archive-hero-copy{animation:none;background-position:50% 50%}}
+
