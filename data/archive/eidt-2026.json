@@ -1,0 +1,169 @@
+{
+  "year": 2026,
+  "edition": "2nd edition",
+  "title": "The 2nd International Conference on Explainable Intelligence in Digital Twins",
+  "shortTitle": "EIDT 2026",
+  "dates": "9–11 November 2026",
+  "location": "Hanoi, Vietnam",
+  "venue": "Posts and Telecommunications Institute of Technology (PTIT), Hanoi, Vietnam",
+  "format": "Hybrid conference",
+  "logo": "images/logo.png",
+  "banner": "images/banner.png",
+  "intro": [
+    "EIDT 2026 continued the conference series as an international forum for research in Explainable Artificial Intelligence (XAI) and Digital Twin technologies. The second edition brought together researchers and practitioners to discuss transparent, interpretable, and trustworthy intelligent systems.",
+    "The conference was hosted in Hanoi and organized by Ho Chi Minh City Open University (HCMCOU) in collaboration with the Posts and Telecommunications Institute of Technology (PTIT), with international academic and industry participation."
+  ],
+  "facts": [
+    [
+      "Conference dates",
+      "9–11 November 2026"
+    ],
+    [
+      "Location",
+      "Hanoi, Vietnam"
+    ],
+    [
+      "Format",
+      "Hybrid"
+    ],
+    [
+      "Submissions",
+      "157 papers received"
+    ],
+    [
+      "Papers accepted",
+      "56"
+    ],
+    [
+      "Authors",
+      "181"
+    ]
+  ],
+  "topics": [
+    {
+      "title": "Hardware and Infrastructure",
+      "items": [
+        "AI chip architecture and design",
+        "Embedded systems and IoT platforms",
+        "Measurement systems and interoperability"
+      ]
+    },
+    {
+      "title": "Explainable AI Techniques and Methodologies",
+      "items": [
+        "Explainability in AI models",
+        "Visualization and evaluation of explainability",
+        "Blockchain-integrated XAI"
+      ]
+    },
+    {
+      "title": "Intelligent Communication and Networking",
+      "items": [
+        "AI-enabled network architectures",
+        "Edge and real-time networking",
+        "Time-sensitive networking"
+      ]
+    },
+    {
+      "title": "Human–AI Interaction",
+      "items": [
+        "User interfaces for explainable AI",
+        "Human trust and interaction with AI",
+        "Explainable software engineering"
+      ]
+    },
+    {
+      "title": "Autonomous Systems and Critical Applications",
+      "items": [
+        "Autonomous vehicles and robotics",
+        "XAI in healthcare and finance",
+        "Security and critical applications"
+      ]
+    }
+  ],
+  "highlights": [
+    "EIDT 2026 was organized by Ho Chi Minh City Open University (HCMCOU) and the Posts and Telecommunications Institute of Technology (PTIT).",
+    "The conference received 157 paper submissions, with 56 papers accepted; the submissions involved 181 authors.",
+    "The event brought together speakers and participants from academia, research institutions, and industry."
+  ],
+  "speakers": [
+    {
+      "name": "Prof. Torsten Braun",
+      "affiliation": "Institute of Computer Science, University of Bern, Switzerland",
+      "topic": "Distributed machine learning for future mobile communication networks and emerging applications",
+      "image": "images/speakers/torsten-braun.jpg"
+    },
+    {
+      "name": "Prof. Hyunjoon Moon",
+      "affiliation": "Sejong University, South Korea",
+      "topic": "Multimodal AI and related emerging research directions",
+      "image": "images/speakers/hyunjoon-moon.png"
+    }
+  ],
+  "organizers": [
+    [
+      "Ho Chi Minh City Open University (HCMCOU)",
+      "Vietnam",
+      "Host"
+    ],
+    [
+      "Posts and Telecommunications Institute of Technology (PTIT)",
+      "Vietnam",
+      "Co-organizer"
+    ],
+    [
+      "Kasetsart University",
+      "Thailand",
+      "Technical support"
+    ],
+    [
+      "Sejong University",
+      "South Korea",
+      "Technical support"
+    ],
+    [
+      "Chung-Ang University",
+      "South Korea",
+      "Technical support"
+    ]
+  ],
+  "proceedings": {
+    "title": "Proceedings of the 2nd International Conference on Explainable Intelligence in Digital Twins (EIDT 2026)",
+    "subtitle": "November 9–11, Hanoi, Vietnam",
+    "series": "Lecture Notes in Electrical Engineering, Volume 1723",
+    "editors": "Nhu-Ngoc Dao, Vinh Truong Hoang, and Long B. Le",
+    "link": "https://link.springer.com/book/9789819277827",
+    "image": "images/proceedings.webp",
+    "note": "The EIDT 2026 proceedings are published by Springer in the Lecture Notes in Electrical Engineering series."
+  },
+  "nav": [
+    [
+      "Overview",
+      "overview"
+    ],
+    [
+      "At a glance",
+      "facts"
+    ],
+    [
+      "Research themes",
+      "themes"
+    ],
+    [
+      "Conference highlights",
+      "highlights"
+    ],
+    [
+      "Keynote speakers",
+      "keynotes"
+    ],
+    [
+      "Organizers",
+      "organizers"
+    ],
+    [
+      "Proceedings",
+      "proceedings"
+    ]
+  ]
+}
