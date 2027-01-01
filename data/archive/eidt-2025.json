@@ -105,6 +105,10 @@
       "highlights"
     ],
     [
+      "Keynote speakers",
+      "keynotes"
+    ],
+    [
       "Organizers",
       "organizers"
     ],
@@ -112,5 +116,16 @@
       "Proceedings",
       "proceedings"
     ]
+  ],
+  "speakers": [
+    {
+      "name": "Prof. Fadi Dornaika"
+    },
+    {
+      "name": "Prof. Byung Seok Shin"
+    },
+    {
+      "name": "Assoc. Prof. U-Xuan Tan"
+    }
   ]
 }
