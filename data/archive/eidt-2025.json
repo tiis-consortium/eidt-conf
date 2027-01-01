@@ -1,0 +1,116 @@
+{
+  "year": 2025,
+  "edition": "1st edition",
+  "title": "International Conference on Explainable Intelligence in Digital Twins",
+  "shortTitle": "EIDT 2025",
+  "dates": "12–14 November 2025",
+  "location": "Ho Chi Minh City, Vietnam",
+  "venue": "Ho Chi Minh City, Vietnam",
+  "format": "In-person conference",
+  "logo": "images/logo.png",
+  "banner": "images/banner.png",
+  "intro": [
+    "The inaugural EIDT conference established an international forum for research on Explainable Artificial Intelligence (XAI), Digital Twin Systems, computer vision, and smart automation.",
+    "The conference brought together researchers, experts, lecturers, and postgraduate students to exchange advances in transparent, interpretable, and trustworthy AI. It focused on the role of explainability in digital-twin-enabled applications and the challenges of deploying dependable intelligent systems."
+  ],
+  "facts": [
+    [
+      "Conference dates",
+      "12–14 November 2025"
+    ],
+    [
+      "Location",
+      "Ho Chi Minh City, Vietnam"
+    ],
+    [
+      "Participants",
+      "More than 150"
+    ],
+    [
+      "Research papers",
+      "38 papers"
+    ],
+    [
+      "Proceedings",
+      "Springer Lecture Notes in Electrical Engineering"
+    ]
+  ],
+  "topics": [
+    {
+      "title": "Explainable Artificial Intelligence",
+      "items": [
+        "Explainability and interpretability of AI models",
+        "Transparent and trustworthy machine learning",
+        "Human-centred and responsible AI"
+      ]
+    },
+    {
+      "title": "Digital Twin Systems",
+      "items": [
+        "Digital twin architectures and applications",
+        "Data-driven modelling and intelligent monitoring",
+        "Digital twins for industrial and smart environments"
+      ]
+    },
+    {
+      "title": "Computer Vision and Smart Automation",
+      "items": [
+        "Computer vision and image understanding",
+        "Intelligent automation and decision support",
+        "AI-enabled applications in real-world systems"
+      ]
+    }
+  ],
+  "highlights": [
+    "The inaugural edition was co-organized by Ho Chi Minh City Open University (HCMCOU) and Chung-Ang University, South Korea.",
+    "More than 150 scientists, experts, lecturers, and postgraduate students from Vietnam and abroad attended the conference.",
+    "The proceedings present 39 papers in the Springer volume, reflecting the conference's research contributions."
+  ],
+  "organizers": [
+    [
+      "Ho Chi Minh City Open University (HCMCOU)",
+      "Vietnam",
+      "Host and co-organizer"
+    ],
+    [
+      "Chung-Ang University",
+      "South Korea",
+      "Co-organizer"
+    ]
+  ],
+  "proceedings": {
+    "title": "Explainable Intelligence in Digital Twins",
+    "subtitle": "Proceedings of EIDT, Ho Chi Minh City, Vietnam, November 12–14, 2025",
+    "series": "Lecture Notes in Electrical Engineering, Volume 1531",
+    "editors": "Nhu-Ngoc Dao, Vinh Truong Hoang, and Fadi Dornaika",
+    "link": "https://link.springer.com/book/10.1007/978-981-95-6111-7",
+    "image": "images/proceedings.webp",
+    "note": "The proceedings volume presents selected papers from EIDT 2025 and is published by Springer."
+  },
+  "nav": [
+    [
+      "Overview",
+      "overview"
+    ],
+    [
+      "At a glance",
+      "facts"
+    ],
+    [
+      "Research themes",
+      "themes"
+    ],
+    [
+      "Conference highlights",
+      "highlights"
+    ],
+    [
+      "Organizers",
+      "organizers"
+    ],
+    [
+      "Proceedings",
+      "proceedings"
+    ]
+  ]
+}
