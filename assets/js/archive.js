@@ -23,11 +23,11 @@ function render(d,key){
  if(speakers)html+=section('keynotes','Keynote speakers','<div class="archive-keynote-grid">'+speakers+'</div>');
  html+=section('organizers','Organizing institutions','<div class="archive-card-grid">'+organizers+'</div>');
  html+=section('proceedings','Conference proceedings',proceeding);
- html+='</main><aside class="archive-side-nav"><p class="nav-title">On this page</p>'+nav+'</aside></div>';
+ html+='</main><nav class="archive-side-nav" aria-label="On this page"><p class="nav-title">On this page</p>'+nav+'</nav></div>';
  html+='<footer class="archive-footer"><div class="archive-footer-inner"><div><strong>'+esc(d.shortTitle)+'</strong><p>International Conference on Explainable Intelligence in Digital Twins</p><p>Historical conference archive · © '+d.year+'</p></div><div><div class="footer-links"><a href="../../index.html">EIDT 2027</a><a href="../../index.html#archive">Conference archive</a></div><a class="flag-counter" href="https://info.flagcounter.com/P1VI" target="_blank" rel="noopener" aria-label="View website visitor statistics"><img src="https://s01.flagcounter.com/count2/P1VI/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_4/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Visitor counter"></a></div></div></footer>';
  document.getElementById('archive-app').innerHTML=html;
  const links=[...document.querySelectorAll('.archive-side-nav a')],sections=links.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean);
- if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id))}}),{rootMargin:'-25% 0px -65% 0px'});sections.forEach(s=>io.observe(s))}
+ if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>{const active=a.hash==='#'+e.target.id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});const activeLink=links.find(a=>a.hash==='#'+e.target.id);if(activeLink&&window.matchMedia('(max-width: 980px)').matches)activeLink.scrollIntoView({block:'nearest',inline:'nearest'})}}),{rootMargin:'-20% 0px -68% 0px'});sections.forEach(s=>io.observe(s))}
 }
 document.addEventListener('DOMContentLoaded',function(){
  const key=document.body.dataset.archive;
