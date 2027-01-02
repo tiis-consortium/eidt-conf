@@ -201,3 +201,12 @@ footer{margin-top:28px;padding:22px 0;background:linear-gradient(110deg,#102238,
   margin-left: auto;
   margin-right: auto;
 }
+
+
+/* TIIS Consortium attribution in the main footer */
+.footer-organized{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
+.footer-organized>span,.archive-organized>span{font-size:.68rem;line-height:1.2;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:#b9c8d8}
+.footer-organized a,.archive-organized a{display:inline-flex;align-items:center}
+.footer-organized img{display:block;width:auto;height:34px;max-width:150px;object-fit:contain}
+@media(max-width:900px){.footer-organized{grid-column:1/-1}}
+@media(max-width:560px){.footer-organized{padding:0 0 10px;border-bottom:1px solid rgba(255,255,255,.12)}.footer-organized img{height:32px}}
