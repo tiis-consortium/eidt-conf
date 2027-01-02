@@ -267,3 +267,9 @@ body{overflow-x:clip}
   .archive-header-links a{font-size:.66rem;padding:6px}
 }
 @media(prefers-reduced-motion:reduce){.archive-side-nav,.archive-side-nav .archive-nav-links a{transition:none}}
+
+
+/* TIIS Consortium attribution in archived edition footers */
+.archive-organized{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:14px}
+.archive-organized img{display:block;width:auto;height:34px;max-width:150px;object-fit:contain}
+@media(max-width:700px){.archive-organized{margin-top:12px}.archive-organized img{height:32px}}
